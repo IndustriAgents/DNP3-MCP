@@ -1,5 +1,7 @@
 # DNP3 MCP Server
 
+[Quick start](#quick-start) · [Install](#install) · [Protocol directory](https://github.com/IndustriAgents/IndustriConnect#projects-overview) · [Security](SECURITY.md)
+
 [![CI](https://github.com/IndustriAgents/DNP3-MCP/actions/workflows/ci.yml/badge.svg)](https://github.com/IndustriAgents/DNP3-MCP/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![MCP](https://img.shields.io/badge/MCP-compatible-purple)](https://modelcontextprotocol.io)
@@ -373,3 +375,7 @@ implemented tool coverage, policy changes, test requirements and remaining limit
 The local status tool exposes `capabilities`; backend support does not establish device permission or reachability.
 
 Responses now have aggregate per-call fragment, byte and point budgets; exhaustion preserves confirmed data and never retries or confirms overflowing fragments. Details and the remaining roadmap are in [protocol research](docs/protocol-research.md).
+
+## Community resources
+
+[Project standards](https://github.com/IndustriAgents/.github/blob/main/PROJECT_STANDARDS.md) · [Get help](https://github.com/IndustriAgents/.github/blob/main/SUPPORT.md) · [Research and roadmap](https://github.com/IndustriAgents/.github/blob/main/ROADMAP.md)
