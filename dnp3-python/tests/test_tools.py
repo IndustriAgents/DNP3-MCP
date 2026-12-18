@@ -116,9 +116,9 @@ async def test_every_tool_has_a_description_and_typed_schema(tmp_path: Path) -> 
 
 async def test_server_info_reports_the_package_version(tmp_path: Path) -> None:
     server, _ = build(tmp_path)
-    assert server.mcp._mcp_server.version == version("industriagents-dnp3-mcp")
+    assert server.mcp._mcp_server.version == version("dnp3-mcp-server")
     options = server.mcp._mcp_server.create_initialization_options()
-    assert options.server_version == version("industriagents-dnp3-mcp") != version("mcp")
+    assert options.server_version == version("dnp3-mcp-server") != version("mcp")
 
 
 async def test_writes_are_refused_by_default(tmp_path: Path) -> None:
@@ -277,7 +277,7 @@ async def test_ping_reports_one_configuration(tmp_path: Path) -> None:
         "points": 4096,
     }
     assert data["point_aliases"] == 4
-    assert data["server_version"] == version("industriagents-dnp3-mcp")
+    assert data["server_version"] == version("dnp3-mcp-server")
     assert data["dnp3_library"] == f"dnp3py {version('dnp3py')}"
     assert master.calls == []
 

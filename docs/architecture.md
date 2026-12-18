@@ -158,13 +158,14 @@ late read or event-consuming poll; the per-operation session is still closed.
 ## Packages
 
 ```sh
-uvx --from industriagents-dnp3-mcp==0.3.0 dnp3-mcp
-npx -y industriagents-dnp3-mcp@0.3.0
+uvx dnp3-mcp-server
+npx -y dnp3-mcp-server
 ```
 
-The distribution is deliberately prefixed: several generic protocol names on
-PyPI belong to other projects. Python import names and command names remain
-`dnp3_mcp` and `dnp3-mcp`. npm requires Node 20+ and uv; uv provisions a
+The distribution is `dnp3-mcp-server`, named like OPC UA's `opcua-mcp-server`.
+0.3.0 and earlier were published as `industriagents-dnp3-mcp`.
+The Python import name remains `dnp3_mcp`, and both `dnp3-mcp` and `dnp3-mcp-server`
+start the server. npm requires Node 20+ and uv; uv provisions a
 compatible Python on first run. npm bundles a version-checked wheel and passes
 stdio, signals, environment and CLI arguments through to it. Network access is
 needed on first use to resolve Python dependencies. Native drivers/permissions

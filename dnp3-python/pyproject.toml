@@ -1,5 +1,5 @@
 [project]
-name = "industriagents-dnp3-mcp"
+name = "dnp3-mcp-server"
 version = "0.3.0"
 description = "Model Context Protocol server for DNP3 SCADA networks."
 readme = "README.md"
@@ -34,8 +34,14 @@ interop = [
     "yadnp3==3.2.1.2; sys_platform == 'linux' and platform_machine == 'x86_64'",
 ]
 
+[project.urls]
+Homepage = "https://github.com/IndustriAgents/DNP3-MCP"
+Repository = "https://github.com/IndustriAgents/DNP3-MCP"
+Issues = "https://github.com/IndustriAgents/DNP3-MCP/issues"
+
 [project.scripts]
 dnp3-mcp = "dnp3_mcp.cli:main"
+dnp3-mcp-server = "dnp3_mcp.cli:main"
 
 [build-system]
 requires = ["hatchling"]
