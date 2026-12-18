@@ -76,7 +76,7 @@ async def test_mcp_session_against_the_mock(mock_process: int, tmp_path: Path) -
     async with stdio_client(params) as (read, write), ClientSession(read, write) as session:
         init = await session.initialize()
         assert init.serverInfo.name == "DNP3 MCP Server"
-        assert init.serverInfo.version == version("industriagents-dnp3-mcp")
+        assert init.serverInfo.version == version("dnp3-mcp-server")
 
         tools = (await session.list_tools()).tools
         assert len(tools) == 6 and all(tool.description for tool in tools)

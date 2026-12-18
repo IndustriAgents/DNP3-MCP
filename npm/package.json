@@ -1,11 +1,12 @@
 {
-  "name": "industriagents-dnp3-mcp",
+  "name": "dnp3-mcp-server",
   "version": "0.3.0",
   "description": "Independent DNP3 MCP server; versioned Python wheel launcher (requires uv).",
   "license": "MIT",
   "type": "module",
   "bin": {
-    "dnp3-mcp": "bin/cli.mjs"
+    "dnp3-mcp": "bin/cli.mjs",
+    "dnp3-mcp-server": "bin/cli.mjs"
   },
   "files": [
     "bin/",
